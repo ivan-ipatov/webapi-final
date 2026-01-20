@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+aiosqlite
+httpx
+nats-py
+pydantic
+pydantic-settings
+python-dotenv

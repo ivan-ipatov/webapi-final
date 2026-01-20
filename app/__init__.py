@@ -1,0 +1,7 @@
+# FastAPI Monitoring Application
+
+
+
+
+
+
